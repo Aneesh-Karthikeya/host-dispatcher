@@ -1,0 +1,10 @@
+# Build output (recreate with `make`)
+build/
+bin/
+*.o
+
+# Editor / OS clutter
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
